@@ -1,0 +1,3 @@
+[submodule "submodule/vue-lib-submodule-kit"]
+	path = submodule/vue-lib-submodule-kit
+	url = git@github.com:nicolidin/vue-lib-submodule-kit.git
