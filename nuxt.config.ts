@@ -20,7 +20,7 @@ export default defineNuxtConfig({
     'nuxt-auth-utils',
   ],
 
-  plugins: ['~/plugins/lib-styles.client.ts', '~/plugins/vuetify.ts'],
+  plugins: ['~/plugins/vuetify.ts'],
 
   nitro: {
     preset: process.env.NUXT_PRESET ?? undefined,
@@ -45,6 +45,8 @@ export default defineNuxtConfig({
 
   css: [
     '@mdi/font/css/materialdesignicons.css',
+    path.resolve(libSrcPath, 'style.css'),
+    path.resolve(libSrcPath, 'styles/vue-lib-exo-corrected.scss'),
     '~/assets/main.scss',
   ],
 
